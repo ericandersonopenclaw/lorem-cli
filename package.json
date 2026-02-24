@@ -1,0 +1,1 @@
+{"name": "lorem-cli", "version": "0.1.0", "description": "CLI for lorem ipsum", "bin": {"lorem": "./lorem.js"}, "main": "lorem.js", "scripts": {"start": "node lorem.js"}, "keywords": ["lorem", "ipsum", "generator", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
